@@ -1,5 +1,4 @@
-# Huntress-Style-Incident-response
-# 🛡️ Huntress-Style SOC Incident Support Simulation
+# 🛡️ SOC Incident Support Simulation
 
 ## Overview
 
